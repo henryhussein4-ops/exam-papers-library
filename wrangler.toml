@@ -1,0 +1,7 @@
+name = "exam-papers-library"
+main = "workers.js"
+compatibility_date = "2026-07-01"
+workers_dev = true
+
+[vars]
+RTDB_URL = "https://smart-talks-a045c-default-rtdb.firebaseio.com"
